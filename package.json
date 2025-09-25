@@ -1,0 +1,23 @@
+{
+  "name": "books-api",
+  "version": "1.0.0",
+  "description": "A simple REST API using Node.js and Express.js to manage a list of books with CRUD operations, tested with Postman.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/snehakadligondi/books-api.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/snehakadligondi/books-api/issues"
+  },
+  "homepage": "https://github.com/snehakadligondi/books-api#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
