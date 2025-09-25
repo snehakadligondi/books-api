@@ -13,6 +13,9 @@ I created endpoints to perform CRUD operations — adding, reading, updating, an
 1. Clone the repository.  
 2. Go to the project folder.  
 3. Run:
+
+
+
 **npm install
 node index.js
 Use Postman to test the APIs.**
